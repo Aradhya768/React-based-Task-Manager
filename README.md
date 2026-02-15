@@ -11,7 +11,7 @@ This project demonstrates core frontend development concepts including component
 - Mark tasks as completed
 - Persistent data storage using Local Storage
 
-## 🛠 Tech Stack
+## Tech Stack
 
 - React
 - JavaScript (ES6)
